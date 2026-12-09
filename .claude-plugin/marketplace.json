@@ -10,7 +10,7 @@
     {
       "name": "sexton",
       "source": "./plugin",
-      "description": "A deterministic record of your machine, rung like a bell when something needs you."
+      "description": "Lets Claude roast your terrible update hygiene. A deterministic record of your machine, rung like a bell when something needs you."
     }
   ]
 }
